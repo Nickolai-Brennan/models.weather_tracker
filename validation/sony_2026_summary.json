@@ -1,0 +1,45 @@
+{
+  "event": "R2026006",
+  "course": "006",
+  "source_run": 50232510232,
+  "artifact": 17197417826,
+  "coordinate_revision": "candidate-v1",
+  "formula": "WTR-v1-pilot",
+  "scope": "tee-time only",
+  "hours": 120,
+  "matched": 388,
+  "formula_coverage": 0.85,
+  "gust_coverage": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "n": 120,
+      "mean": 0.975,
+      "min": 0.45,
+      "max": 1.35
+    },
+    {
+      "round": 2,
+      "n": 120,
+      "mean": 1.95,
+      "min": 1.95,
+      "max": 1.95
+    },
+    {
+      "round": 3,
+      "n": 74,
+      "mean": 1.8527027027027028,
+      "min": 1.35,
+      "max": 1.95
+    },
+    {
+      "round": 4,
+      "n": 74,
+      "mean": 2.231081081081081,
+      "min": 1.95,
+      "max": 2.75
+    }
+  ],
+  "overall_mean": 1.6835051546391753,
+  "season_release": false
+}
